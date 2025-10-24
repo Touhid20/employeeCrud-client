@@ -1,1 +1,26 @@
-/* You can add global styles to this file, and also import other style files */
+/* You can add global styles to this file, and also import other style files 
+@import 'bootstrap/dist/css/bootstrap.min.css';   */
+
+footer {
+    position: relative;              /* absolute এর বদলে relative ব্যবহার করো */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #007bff !important;
+    color: white;
+    text-align: center;
+    padding: 10px 0;               
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;               
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 576px) {
+    footer {
+        font-size: 14px;
+        padding: 8px 0;
+    }
+}
